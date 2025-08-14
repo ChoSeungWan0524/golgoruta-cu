@@ -28,7 +28,7 @@
 <!--						<div class="swiper-wrapper">-->
 <!--							<div class="swiper-slide" th:each="bannerImgList, index : ${bannerImgList}">-->
 <!--								<a th:href="'/event/detail/' + ${bannerImgList.evIdx}">-->
-<!--									<img th:src="${'https://admin.docha.co.kr/img/event/' + bannerImgList.evBannerImgIdx}">-->
+<!--									<img th:src="${'https://www.golgoruta.co.kr/uploadImg/event/' + bannerImgList.evBannerImgIdx}">-->
 <!--								</a>-->
 <!--							</div>-->
 <!--							<div class="swiper-slide" th:if="${bannerImgList.empty}">-->
@@ -51,7 +51,7 @@
 				<ul>
 					<li class="threevi" th:each="presentImgList, index : ${presentImgList}">
 						<div class="img" >
-							<a th:href="'/lowcredit/detail/' + ${presentImgList.lcIdx}"><img th:src="${'https://admin.docha.co.kr/img/lowcredit/' + presentImgList.lcListImgIdx}"></a></div>
+							<a th:href="'/lowcredit/detail/' + ${presentImgList.lcIdx}"><img th:src="${'https://www.golgoruta.co.kr/uploadImg/lowcredit/' + presentImgList.lcListImgIdx}"></a></div>
 					</li>
 				</ul>
 			</div>
@@ -62,7 +62,7 @@
 					<li th:each="pastImgList, index : ${pastImgList}" th:data-value="${pastImgList.lcIdx}">
 						<div class="img">
 							<a th:href="'/lowcredit/detail/' + ${pastImgList.lcIdx}">
-							<img th:src="${'https://admin.docha.co.kr/img/lowcredit/' + pastImgList.lcListImgIdx}"></a></div>
+							<img th:src="${'https://www.golgoruta.co.kr/uploadImg/lowcredit/' + pastImgList.lcListImgIdx}"></a></div>
 					</li>
 				</ul>
 			</div>

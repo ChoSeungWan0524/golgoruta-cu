@@ -465,7 +465,7 @@ body.menu-on {  overflow: hidden; }
 body.menu-on .m-gnb{ right:0; opacity:1; }
 body.menu-on .bg-gnb { display: block; }
 
-#footer { position:absolute;left:0;right:0;bottom:0; padding: 80px 0; background:#f8f8f8; height: 240px;}
+#footer { position:absolute;left:0;right:0;bottom:0; padding: 40px 0; background:#f8f8f8; height: 240px;}
 #footer .inner { position:relative; }
 #footer .logo { }
 #footer .logo img { width:79px; }
@@ -473,7 +473,7 @@ body.menu-on .bg-gnb { display: block; }
 #footer .cs span { display:inline-block; vertical-align:middle; font-size:1.6rem; color:#929eb5; }
 #footer .cs strong { display:inline-block; vertical-align:middle; font-size:1.6rem; color:#323d63; font-weight:600; position:relative; padding-left:11px; margin-left:10px;  }
 #footer .cs strong:before { content:''; position:absolute; left:0; top:2px; bottom:2px; width:1px; background:#e1e1e1; }
-#footer .cs div { font-size:1.2rem; line-height:1.58; color:#c2c2c2; padding-top:10px; }
+#footer .cs div { font-size:1.2rem; line-height:1.58; color:#c2c2c2; padding-top:0px; }
 #footer .addr {font-size:1.2rem; color:#c2c2c2; margin-top:48px; }
 #footer .addr p { padding-top:10px;}
 
@@ -1098,7 +1098,7 @@ body.menu-on .bg-gnb { display: block; }
 	.main .main-banner-txt {font-size: 24px;}
 	.main .main-info-item {width: 50%;}
 
-	#footer {height: 320px; padding: 50px 0;}
+	#footer {height: 320px; padding: 35px 0;}
 	#footer .inner2 .cs {position: static; margin-top: 30px;}
 }
 

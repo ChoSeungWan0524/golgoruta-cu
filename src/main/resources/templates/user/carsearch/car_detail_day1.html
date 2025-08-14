@@ -126,19 +126,19 @@
         <div class="slider-box">
           <div class="swiper-container">
             <div class="swiper-wrapper">
-              <div class="swiper-slide">
+<!--              <div class="swiper-slide">-->
                 <img id="carImg">
                 <!--                th:src="${'https://admin.golgoruta.co.kr/img/car/' + carDetail[0].getImgIdx()}">-->
-              </div>
-              <!--              								<div class="swiper-slide"><img src="../../../static/img/common/tmp_detail.jpg"></div>-->
-              <!--              								<div class="swiper-slide"><img src="../../../static/img/common/tmp_detail.jpg"></div>-->
-              <!--              								<div class="swiper-slide"><img src="../../../static/img/common/tmp_detail.jpg"></div>-->
+<!--              </div>-->
+<!--                      <div class="swiper-slide"><img src="../../../static/img/common/tmp_detail.jpg"></div>-->
+<!--                      <div class="swiper-slide"><img src="../../../static/img/common/tmp_detail.jpg"></div>-->
+<!--                      <div class="swiper-slide"><img src="../../../static/img/common/tmp_detail.jpg"></div>-->
             </div>
-            <div class="swiper-pagination"></div>
-            <!--
-            <div class="swiper-button-next"></div>
-            <div class="swiper-button-prev"></div>
-            -->
+<!--            <div class="swiper-pagination"></div>-->
+
+<!--            <div class="swiper-button-next"></div>-->
+<!--            <div class="swiper-button-prev"></div>-->
+
           </div>
         </div>
 
@@ -1850,7 +1850,7 @@
             deliveryStandardPay = carDetail.deliveryStandardPay;
             deliveryAddPay = carDetail.deliveryAddPay;
 
-            document.getElementById("carImg").src = "https://admin.docha.co.kr/img/car/" + carDetail.imgIdx;
+            document.getElementById("carImg").src = "https://www.golgoruta.co.kr/uploadImg/car/" + carDetail.imgIdx;
 
             $('#companyName').text(carDetail.companyName);
             $('#branchName').text(carDetail.branchName);
