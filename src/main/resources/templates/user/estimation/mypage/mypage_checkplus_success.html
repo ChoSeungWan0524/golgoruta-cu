@@ -1,0 +1,54 @@
+<!doctype html>
+<html lang="ko" xmlns="http://www.w3.org/1999/xhtml" xmlns:th="http://www.thymeleaf.org">
+<head th:replace="header :: mainHead"></head>
+<head>
+    <title>NICE평가정보 - CheckPlus 안심본인인증</title>
+</head>
+<body>
+
+<script th:inline="javascript">
+
+    var urIdx = /*[[${session.SPRING_SECURITY_CONTEXT.authentication.principal.urIdx}]]*/'default';
+    var sName = /*[[${sName}]]*/'';                             //이름
+    var sBirthDate = /*[[${sBirthDate}]]*/'';                   //생년월일
+    var sGender = /*[[${sGender}]]*/'';                         //성별
+    var sMobileNo = /*[[${sMobileNo}]]*/'';                     //휴대폰 번호
+
+        var url = "/user/mypage/updateUserInfo.do";
+        var data = {
+            "urIdx": urIdx,
+            "userName": sName,
+            "userContact1": sMobileNo,
+            "userBirthday": dateFormatter(sBirthDate),
+            "userGender": sGender
+        };
+
+        $.ajax({
+            type: "post",
+            url: url,
+            data: JSON.stringify(data),
+            contentType: "application/json",  // ajax 통신으로 보내는 타입
+            async:false,
+            success: function (res) {
+                if (res.res === 1) {
+                    if (jQuery.browser.mobile) {
+                        location.href = '/user/mypage.do';
+                    } else {
+                        opener.location.href = '/user/mypage.do';
+                        window.close();
+                    }
+                    window.close();
+                } else {
+                    alert("수정 실패");
+                    window.close();
+                }
+            }, error: function () {
+                console.log("error");
+            }
+        }).done(function (res) {
+            console.log(res);
+        });
+
+</script>
+</body>
+</html>
