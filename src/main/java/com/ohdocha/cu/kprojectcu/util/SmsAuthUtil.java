@@ -186,8 +186,8 @@ public class SmsAuthUtil {
         
         
         ObjectMapper mapper = new ObjectMapper();
-		paramMap.put("PHONE", "01076820622");
-	    paramMap.put("CALLBACK","01076820622");
+		paramMap.put("PHONE", "01030194419");
+	    paramMap.put("CALLBACK","01030194419");
 	    paramMap.put("MSG", "");
 	    paramMap.put("TEMPLATE_CODE", "RU01");
 	    paramMap.put("FAILED_TYPE", "SMS");
